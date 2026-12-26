@@ -1,0 +1,21 @@
+{
+  "validLogin": {
+    "description": "Login with valid credentials",
+    "regfirstName": "Winseeyy",
+    "reglastName": "Sy",
+    "regTelephone": "123456",
+    "regPassword": "123qweASD",
+    "regConfirmPassword": "123qweASD"
+  },
+  "invalidUsername": {
+    "description": "Login with invalid username",
+    "username": "wronguser1@open.com",
+    "password": "valid123"
+  },
+  "invalidPassword": {
+    "description": "Login with invalid password",
+    "username": "validuser@open.com",
+    "password": "wrong123"
+  }
+  
+}

@@ -1,0 +1,29 @@
+{
+  "name": "playwright_js_framework",
+  "version": "1.0.0",
+  "description": "This is a Playwright JS framework project.",
+  "main": "index.js",
+  "scripts": {
+    "qatest": "ENV=qa npx playwright test",
+    "qatest:headed": "ENV=qa npx playwright test --headed",
+    "qatest:chrome": "ENV=qa npx playwright test --project=chromium",
+    "stagetest": "ENV=stage npx playwright test",
+    "stagetest:headed": "ENV=stage npx playwright test --headed",
+    "stagetest:chrome": "ENV=stage npx playwright test --project=chromium",
+    "reporting:open": "open reporting-labs/index.html",
+    "reporting:clean": "rm -rf reporting-labs"
+  },
+  "keywords": [],
+  "author": "Aldrin Sy",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "reporting-labs": "^0.6.26"
+  },
+  "dependencies": {
+    "csv-parse": "^7.0.3",
+    "dotenv": "^18.0.10"
+  }
+}

@@ -1,0 +1,5 @@
+scenario,username,password
+invalidUsername,invalid1@open.com,pw123
+invalidUsername,invalid2@open.com,pw123
+invalidPassword,pwbatchtest@open.com,wrong123
+invalidPassword,pwbatchtest@open.com,wrong456

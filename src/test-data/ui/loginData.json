@@ -1,0 +1,18 @@
+{
+  "validLogin": {
+    "description": "Login with valid credentials",
+    "username": "pwbatchtest@open.com",
+    "password": "pw123"
+  },
+  "invalidUsername": {
+    "description": "Login with invalid username",
+    "username": "wronguser1@open.com",
+    "password": "valid123"
+  },
+  "invalidPassword": {
+    "description": "Login with invalid password",
+    "username": "validuser@open.com",
+    "password": "wrong123"
+  }
+  
+}
