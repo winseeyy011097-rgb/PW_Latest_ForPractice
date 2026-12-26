@@ -90,7 +90,7 @@ const validDetails = testDataCsvs.filter(
 
 // CSV Registration - LOOP
 for (const row of validDetails) {
-  test(`CSV valid registration: ${row.regfirstName}`, async ({ registrationPage ,page }) => {
+  test(`CSV valid registrations: ${row.regfirstName}`, async ({ registrationPage ,page }) => {
 
 
     await registrationPage.doReg(
