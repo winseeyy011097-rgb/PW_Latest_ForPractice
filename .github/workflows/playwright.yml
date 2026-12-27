@@ -51,7 +51,11 @@ jobs:
           restore-keys: reporting-labs-history-${{ github.event.inputs.environment || 'QA' }}-
 
       - name: Run tests
-        run: npx playwright test --project=chromium
+        run: |
+          echo "BASE_URL exists: ${{ secrets.BASE_URL != '' }}"
+          echo "APPUSERNAME exists: ${{ secrets.APPUSERNAME != '' }}"
+          echo "APPPASSWORD exists: ${{ secrets.APPPASSWORD != '' }}"
+          npx playwright test --project=chromium
         env:
           ENV: ${{ github.event.inputs.environment || 'QA' }}
           BASE_URL: ${{ secrets.BASE_URL }}
