@@ -2,7 +2,7 @@ import { test, expect } from "../../src/fixtures/pageFixtures";
 
 test.beforeEach(async ({ loginPage }) => {
   await loginPage.goToLoginPage();
-  await loginPage.doLogin(process.env.USERNAME!, process.env.PASSWORD!);
+  await loginPage.doLogin(process.env.APPUSERNAME!, process.env.APPPASSWORD!);
 });
 
 test(`search test count`, async ({ homePage, searchResultPage }) => {
