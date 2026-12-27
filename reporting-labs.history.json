@@ -1,35 +1,5 @@
 [
  {
-  "time": 1797923326493,
-  "duration": 3133.679,
-  "passed": 0,
-  "failed": 1,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::tests/ui/registration.spec.ts::JSON register with valid details": [
-    "f",
-    1773
-   ]
-  }
- },
- {
-  "time": 1797940499839,
-  "duration": 13624.791,
-  "passed": 1,
-  "failed": 0,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::tests/ui/registration.spec.ts::JSON register with valid details": [
-    "p",
-    5637
-   ]
-  }
- },
- {
   "time": 1797940518483,
   "duration": 4030.2740000000003,
   "passed": 1,
@@ -458,6 +428,188 @@
    "chromium::tests/ui/search.spec.ts::verify user is able to land on the product page": [
     "p",
     1638
+   ]
+  }
+ },
+ {
+  "time": 1798361146692,
+  "duration": 12883.391000000001,
+  "passed": 20,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 20,
+  "tests": {
+   "chromium::tests/ui/home.spec.ts::home page title test": [
+    "p",
+    2869
+   ],
+   "chromium::tests/ui/home.spec.ts::home page headers exist test": [
+    "p",
+    2863
+   ],
+   "chromium::tests/ui/login.spec.ts::Login page title test": [
+    "p",
+    2375
+   ],
+   "chromium::tests/ui/login.spec.ts::Forgot password link visibility": [
+    "p",
+    2372
+   ],
+   "chromium::tests/ui/login.spec.ts::ENV Login with valid credentials": [
+    "p",
+    2971
+   ],
+   "chromium::tests/ui/login.spec.ts::JSON Login with valid credentials": [
+    "p",
+    2905
+   ],
+   "chromium::tests/ui/login.spec.ts::JSON Login with invalid username": [
+    "p",
+    1268
+   ],
+   "chromium::tests/ui/login.spec.ts::JSON Login with invalid password": [
+    "p",
+    1260
+   ],
+   "chromium::tests/ui/login.spec.ts::CSV Invalid username: invalid1@open.com": [
+    "p",
+    1296
+   ],
+   "chromium::tests/ui/login.spec.ts::CSV Invalid username: invalid2@open.com": [
+    "p",
+    1292
+   ],
+   "chromium::tests/ui/login.spec.ts::CSV Invalid password scenario 1": [
+    "p",
+    1546
+   ],
+   "chromium::tests/ui/login.spec.ts::CSV Invalid password scenario 2": [
+    "p",
+    1165
+   ],
+   "chromium::tests/ui/registration.spec.ts::Registration page title test": [
+    "p",
+    1002
+   ],
+   "chromium::tests/ui/registration.spec.ts::JSON register with valid details": [
+    "p",
+    8883
+   ],
+   "chromium::tests/ui/registration.spec.ts::CSV - register with valid details": [
+    "p",
+    1517
+   ],
+   "chromium::tests/ui/registration.spec.ts::CSV valid registrations: Winseeyy": [
+    "p",
+    1552
+   ],
+   "chromium::tests/ui/registration.spec.ts::CSV valid registrations: Wins": [
+    "p",
+    1833
+   ],
+   "chromium::tests/ui/registration.spec.ts::CSV valid registrations: Aldwin": [
+    "p",
+    1623
+   ],
+   "chromium::tests/ui/search.spec.ts::search test count": [
+    "p",
+    1720
+   ],
+   "chromium::tests/ui/search.spec.ts::verify user is able to land on the product page": [
+    "p",
+    1619
+   ]
+  }
+ },
+ {
+  "time": 1798409244336,
+  "duration": 11929.493,
+  "passed": 20,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 20,
+  "tests": {
+   "chromium::tests/ui/home.spec.ts::home page title test": [
+    "p",
+    2962
+   ],
+   "chromium::tests/ui/home.spec.ts::home page headers exist test": [
+    "p",
+    2883
+   ],
+   "chromium::tests/ui/login.spec.ts::Login page title test": [
+    "p",
+    2559
+   ],
+   "chromium::tests/ui/login.spec.ts::Forgot password link visibility": [
+    "p",
+    2403
+   ],
+   "chromium::tests/ui/login.spec.ts::ENV Login with valid credentials": [
+    "p",
+    2160
+   ],
+   "chromium::tests/ui/login.spec.ts::JSON Login with valid credentials": [
+    "p",
+    3129
+   ],
+   "chromium::tests/ui/login.spec.ts::JSON Login with invalid username": [
+    "p",
+    1562
+   ],
+   "chromium::tests/ui/login.spec.ts::JSON Login with invalid password": [
+    "p",
+    1444
+   ],
+   "chromium::tests/ui/login.spec.ts::CSV Invalid username: invalid1@open.com": [
+    "p",
+    1367
+   ],
+   "chromium::tests/ui/login.spec.ts::CSV Invalid username: invalid2@open.com": [
+    "p",
+    1310
+   ],
+   "chromium::tests/ui/login.spec.ts::CSV Invalid password scenario 1": [
+    "p",
+    1288
+   ],
+   "chromium::tests/ui/login.spec.ts::CSV Invalid password scenario 2": [
+    "p",
+    1291
+   ],
+   "chromium::tests/ui/registration.spec.ts::Registration page title test": [
+    "p",
+    962
+   ],
+   "chromium::tests/ui/registration.spec.ts::JSON register with valid details": [
+    "p",
+    7278
+   ],
+   "chromium::tests/ui/registration.spec.ts::CSV - register with valid details": [
+    "p",
+    1746
+   ],
+   "chromium::tests/ui/registration.spec.ts::CSV valid registrations: Winseeyy": [
+    "p",
+    1888
+   ],
+   "chromium::tests/ui/registration.spec.ts::CSV valid registrations: Wins": [
+    "p",
+    1824
+   ],
+   "chromium::tests/ui/registration.spec.ts::CSV valid registrations: Aldwin": [
+    "p",
+    1721
+   ],
+   "chromium::tests/ui/search.spec.ts::search test count": [
+    "p",
+    1924
+   ],
+   "chromium::tests/ui/search.spec.ts::verify user is able to land on the product page": [
+    "p",
+    1708
    ]
   }
  }
