@@ -1,35 +1,5 @@
 [
  {
-  "time": 1797908748098,
-  "duration": 3783.995,
-  "passed": 1,
-  "failed": 0,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::tests/ui/registration.spec.ts::Registering an account": [
-    "p",
-    3660
-   ]
-  }
- },
- {
-  "time": 1797909682828,
-  "duration": 1601.801,
-  "passed": 0,
-  "failed": 1,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::tests/ui/registration.spec.ts::JSON register with valid details": [
-    "f",
-    986
-   ]
-  }
- },
- {
   "time": 1797909735906,
   "duration": 9593.127,
   "passed": 1,
@@ -450,6 +420,44 @@
    "chromium::tests/ui/registration.spec.ts::JSON register with valid details": [
     "p",
     12590
+   ]
+  }
+ },
+ {
+  "time": 1798335078183,
+  "duration": 3745.8190000000004,
+  "passed": 3,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 3,
+  "tests": {
+   "chromium::tests/ui/registration.spec.ts::CSV valid registrations: Winseeyy": [
+    "p",
+    2113
+   ],
+   "chromium::tests/ui/registration.spec.ts::CSV valid registrations: Wins": [
+    "p",
+    1866
+   ],
+   "chromium::tests/ui/registration.spec.ts::CSV valid registrations: Aldwin": [
+    "p",
+    2094
+   ]
+  }
+ },
+ {
+  "time": 1798335097895,
+  "duration": 2058.375,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/ui/registration.spec.ts::CSV - register with valid details": [
+    "p",
+    1386
    ]
   }
  }
