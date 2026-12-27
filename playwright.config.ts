@@ -2,7 +2,7 @@ import { defineConfig, devices } from "@playwright/test";
 import reportingLabs from "./reporting-labs.config";
 import dotenv from "dotenv";
 
-const ENV = process.env.ENV || "qa";
+const ENV = (process.env.ENV || "qa").toLowerCase();
 dotenv.config({ path: `config/.env.${ENV}` });
 
 export default defineConfig({
