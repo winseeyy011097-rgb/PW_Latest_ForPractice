@@ -25,6 +25,7 @@ export default defineConfig({
     trace: "on-first-retry",
     headless: !process.env.CI ? false : true,
   },
+  
 
   /* Configure projects for major browsers */
   projects: [
