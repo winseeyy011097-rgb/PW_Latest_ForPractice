@@ -1,0 +1,73 @@
+[{"id":8748516,"name":"naveen automation","email":"automation_1798550405020@api.com","gender":"male","status":"active"},{"id":8748511,"name":"naveen automation","email":"automation_1798550122964@api.com","gender":"male","status":"active"},{"id":8748504,"name":"naveen automation","email":"automation_1798549618952@api.com","gender":"male","status":"active"},{"id":8748410,"name":"naveen automation","email":"automation_1798541436587@api.com","gender":"male","status":"active"},{"id":8748331,"name":"naveen automation","email":"automation_1798533389731@api.com","gender":"male","status":"active"},{"id":8748129,"name":"naveentest API","email":"mohan@open.com","gender":"male","status":"active"},{"id":8748123,"name":"naveen API","email":"priyaapi90@open.com","gender":"male","status":"active"},{"id":8748120,"name":"naveen automation","email":"automation_1798484867046@api.com","gender":"male","status":"active"},{"id":8748114,"name":"naveen API","email":"priyaapi34@open.com","gender":"male","status":"active"},{"id":8748104,"name":"naveen automation","email":"automation_1798480967287@api.com","gender":"male","status":"active"}]
+[
+  {
+    id: 8748516,
+    name: 'naveen automation',
+    email: 'automation_1798550405020@api.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8748511,
+    name: 'naveen automation',
+    email: 'automation_1798550122964@api.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8748504,
+    name: 'naveen automation',
+    email: 'automation_1798549618952@api.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8748410,
+    name: 'naveen automation',
+    email: 'automation_1798541436587@api.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8748331,
+    name: 'naveen automation',
+    email: 'automation_1798533389731@api.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8748129,
+    name: 'naveentest API',
+    email: 'mohan@open.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8748123,
+    name: 'naveen API',
+    email: 'priyaapi90@open.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8748120,
+    name: 'naveen automation',
+    email: 'automation_1798484867046@api.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8748114,
+    name: 'naveen API',
+    email: 'priyaapi34@open.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8748104,
+    name: 'naveen automation',
+    email: 'automation_1798480967287@api.com',
+    gender: 'male',
+    status: 'active'
+  }
+]

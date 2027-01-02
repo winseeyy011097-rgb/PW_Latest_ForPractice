@@ -1,0 +1,9 @@
+{
+  id: 8750518,
+  name: 'uday',
+  email: 'automation_1798849099741@open.com',
+  gender: 'male',
+  status: 'active'
+}
+201
+Created
