@@ -20,6 +20,7 @@
   "devDependencies": {
     "@playwright/test": "^1.66.1",
     "@types/node": "^26.6.12",
+    "allure-playwright": "^3.17.0",
     "reporting-labs": "^0.6.26"
   },
   "dependencies": {

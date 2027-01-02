@@ -16,7 +16,12 @@ export default defineConfig({
   /* Opt out of parallel tests on CI. */
   workers: process.env.CI ? '50%' : undefined,
 
-  reporter: [["list"], ["reporting-labs", reportingLabs]],
+  reporter: [
+  ["list"],
+  ["blob"],
+  ["allure-playwright"],
+  ["reporting-labs", reportingLabs],
+],
 
   use: {
     baseURL: process.env.BASE_URL,

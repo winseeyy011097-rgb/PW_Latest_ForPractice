@@ -1,20 +1,5 @@
 [
  {
-  "time": 1797940518483,
-  "duration": 4030.2740000000003,
-  "passed": 1,
-  "failed": 0,
-  "flaky": 0,
-  "skipped": 0,
-  "total": 1,
-  "tests": {
-   "chromium::tests/ui/registration.spec.ts::JSON register with valid details": [
-    "p",
-    3873
-   ]
-  }
- },
- {
   "time": 1797977377728,
   "duration": 6946.7609999999995,
   "passed": 1,
@@ -610,6 +595,97 @@
    "chromium::tests/ui/search.spec.ts::verify user is able to land on the product page": [
     "p",
     1708
+   ]
+  }
+ },
+ {
+  "time": 1798867115816,
+  "duration": 9859.509,
+  "passed": 20,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 20,
+  "tests": {
+   "chromium::tests/ui/home.spec.ts::home page title test": [
+    "p",
+    2677
+   ],
+   "chromium::tests/ui/home.spec.ts::home page headers exist test": [
+    "p",
+    2754
+   ],
+   "chromium::tests/ui/login.spec.ts::Login page title test": [
+    "p",
+    1723
+   ],
+   "chromium::tests/ui/login.spec.ts::Forgot password link visibility": [
+    "p",
+    1791
+   ],
+   "chromium::tests/ui/login.spec.ts::ENV Login with valid credentials": [
+    "p",
+    2331
+   ],
+   "chromium::tests/ui/login.spec.ts::JSON Login with valid credentials": [
+    "p",
+    2728
+   ],
+   "chromium::tests/ui/login.spec.ts::JSON Login with invalid username": [
+    "p",
+    1400
+   ],
+   "chromium::tests/ui/login.spec.ts::JSON Login with invalid password": [
+    "p",
+    1422
+   ],
+   "chromium::tests/ui/login.spec.ts::CSV Invalid username: invalid1@open.com": [
+    "p",
+    1386
+   ],
+   "chromium::tests/ui/login.spec.ts::CSV Invalid username: invalid2@open.com": [
+    "p",
+    1381
+   ],
+   "chromium::tests/ui/login.spec.ts::CSV Invalid password scenario 1": [
+    "p",
+    1354
+   ],
+   "chromium::tests/ui/login.spec.ts::CSV Invalid password scenario 2": [
+    "p",
+    1466
+   ],
+   "chromium::tests/ui/registration.spec.ts::Registration page title test": [
+    "p",
+    1095
+   ],
+   "chromium::tests/ui/registration.spec.ts::JSON register with valid details": [
+    "p",
+    5228
+   ],
+   "chromium::tests/ui/registration.spec.ts::CSV - register with valid details": [
+    "p",
+    1541
+   ],
+   "chromium::tests/ui/registration.spec.ts::CSV valid registrations: Winseeyy": [
+    "p",
+    1808
+   ],
+   "chromium::tests/ui/registration.spec.ts::CSV valid registrations: Wins": [
+    "p",
+    1622
+   ],
+   "chromium::tests/ui/registration.spec.ts::CSV valid registrations: Aldwin": [
+    "p",
+    1668
+   ],
+   "chromium::tests/ui/search.spec.ts::search test count": [
+    "p",
+    1577
+   ],
+   "chromium::tests/ui/search.spec.ts::verify user is able to land on the product page": [
+    "p",
+    1716
    ]
   }
  }
