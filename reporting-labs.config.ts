@@ -15,6 +15,11 @@ const config: ReportingLabsOptions = {
 
   // ── Header details ───────────────────────────────────────────────────────────
   // project: { name: 'ShopLite Web', version: '2.4.0', team: 'QA Platform', url: 'https://shoplite.example.com', description: '' },
+  
+    // Disable browser opening and PDF generation in CI
+  open: "never",
+  pdf: false,
+
   metadata: {
     // chips in the header; `build` also labels the run in the trend
     env: process.env.TEST_ENV ?? "local",
