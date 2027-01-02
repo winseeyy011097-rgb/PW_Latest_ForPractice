@@ -13,7 +13,7 @@
 
 name: e2e CI/CD Pipeline
 
-on:
+"on":
   workflow_dispatch:
     inputs:
       environment:
