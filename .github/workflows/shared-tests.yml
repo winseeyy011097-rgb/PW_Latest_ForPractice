@@ -41,6 +41,10 @@ jobs:
       - name: Install Playwright browsers
         run: npx playwright install --with-deps chromium
 
+      - name: Check CI environment
+        run: |
+          echo "CI value: $CI"  
+
       - name: Run shard ${{ matrix.shard }}/${{ inputs.shards }}
         run: npx playwright test --project=chromium --shard=${{ matrix.shard }}/${{ inputs.shards }}
         env:
