@@ -1,0 +1,109 @@
+[{"id":8750577,"name":"uday","email":"automation_1798850266785@open.com","gender":"male","status":"active"},{"id":8750576,"name":"uday","email":"automation_1798850265917@open.com","gender":"male","status":"active"},{"id":8750524,"name":"uday","email":"automation_1798849893318@open.com","gender":"male","status":"active"},{"id":8750522,"name":"uday","email":"automation_1798849892490@open.com","gender":"male","status":"active"},{"id":8750519,"name":"uday","email":"automation_1798849100140@open.com","gender":"male","status":"active"},{"id":8750518,"name":"uday","email":"automation_1798849099741@open.com","gender":"male","status":"active"},{"id":8750216,"name":"Komal J","email":"automation_1798796378339@api.com","gender":"female","status":"active"},{"id":8750215,"name":"Komal J","email":"komalj@gmail.com","gender":"female","status":"active"},{"id":8749570,"name":"Aditya Desai","email":"aditya_desai_41466@rao.example","gender":"male","status":"inactive"},{"id":8749569,"name":"Ananya Sharma","email":"ananya_sharma_19151@chopra.example","gender":"female","status":"active"}]
+[
+  {
+    id: 8750577,
+    name: 'uday',
+    email: 'automation_1798850266785@open.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8750576,
+    name: 'uday',
+    email: 'automation_1798850265917@open.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8750524,
+    name: 'uday',
+    email: 'automation_1798849893318@open.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8750522,
+    name: 'uday',
+    email: 'automation_1798849892490@open.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8750519,
+    name: 'uday',
+    email: 'automation_1798849100140@open.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8750518,
+    name: 'uday',
+    email: 'automation_1798849099741@open.com',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8750216,
+    name: 'Komal J',
+    email: 'automation_1798796378339@api.com',
+    gender: 'female',
+    status: 'active'
+  },
+  {
+    id: 8750215,
+    name: 'Komal J',
+    email: 'komalj@gmail.com',
+    gender: 'female',
+    status: 'active'
+  },
+  {
+    id: 8749570,
+    name: 'Aditya Desai',
+    email: 'aditya_desai_41466@rao.example',
+    gender: 'male',
+    status: 'inactive'
+  },
+  {
+    id: 8749569,
+    name: 'Ananya Sharma',
+    email: 'ananya_sharma_19151@chopra.example',
+    gender: 'female',
+    status: 'active'
+  }
+]
+10
+8750577
+uday
+automation_1798850266785@open.com
+---------------
+last user id:  8749569
+8750577
+8750576
+8750524
+8750522
+8750519
+8750518
+8750216
+8750215
+8749570
+8749569
+---------------
+8750577
+8750576
+8750524
+8750522
+8750519
+8750518
+8750216
+8750215
+8749570
+8749569
+------ALL ids in array---------
+[
+  8750577, 8750576,
+  8750524, 8750522,
+  8750519, 8750518,
+  8750216, 8750215,
+  8749570, 8749569
+]
+9

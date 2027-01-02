@@ -1,0 +1,7 @@
+{
+  id: 8750577,
+  name: 'uday',
+  email: 'automation_1798850266785@open.com',
+  gender: 'male',
+  status: 'active'
+}
