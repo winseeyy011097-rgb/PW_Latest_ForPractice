@@ -58,7 +58,7 @@ jobs:
           OAUTH_CLIENT_ID: ${{ secrets.OAUTH_CLIENT_ID }}
           OAUTH_CLIENT_SECRET: ${{ secrets.OAUTH_CLIENT_SECRET }}
           GRANT_TYPE: ${{ secrets.GRANT_TYPE }}
-          
+
       - name: Upload Reporting Labs report
         if: always()
         uses: actions/upload-artifact@v4
@@ -286,3 +286,33 @@ jobs:
             echo ""
             echo "_GitHub Pages takes a minute or two to update after the deploy._"
           } >> "$GITHUB_STEP_SUMMARY"
+      
+  notify:
+    name: Send Email Notification
+    needs: [test, merge-reports, publish-reports]
+    if: always()
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Send Email
+        uses: dawidd6/action-send-mail@v3
+        with:
+          server_address: smtp.hostinger.com
+          server_port: 465
+          secure: true
+          username: ${{ secrets.EMAIL_USERNAME }}
+          password: ${{ secrets.EMAIL_PASSWORD }}
+          subject: "Sharded Playwright Tests - ${{ needs.test.result }}"
+          to: winseeyy011097@gmail.com
+          from: "CI Bot <${{ secrets.EMAIL_USERNAME }}>"
+          html_body: |
+            <h2>Sharded Playwright Tests Completed</h2>
+            <p>Test status: ${{ needs.test.result }}</p>
+            <p>Merge reports: ${{ needs.merge-reports.result }}</p>
+            <p>Publish reports: ${{ needs.publish-reports.result }}</p>
+            <p>Run ID: ${{ github.run_id }}</p>
+            <p>
+              <a href="https://winseeyy011097-rgb.github.io/PW_Latest_ForPractice/runs/${{ github.run_id }}/index.html">
+                View Test Reports
+              </a>
+            </p>    
